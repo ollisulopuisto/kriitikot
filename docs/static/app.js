@@ -571,8 +571,9 @@ function updateCriticColumnVisibility() {
             if (!cell) continue;
 
             // Arvostelut tässä solussa (sekä tähdet että tekstiarviot)
-            const allReviews = cell.querySelectorAll('.rating-pill, .no-rating');
+            const allReviews = [...cell.querySelectorAll('.rating-pill, .no-rating')].filter(el => el.style.display !== 'none');
             
+            if (allReviews.length === 0 && cell.querySelector('.rating-pill, .no-rating')) continue;
             if (allReviews.length === 0) {
                 // Erityistapaus: jos solussa on pelkkää tekstiä ilman luokkaa tai se on viiva
                 const text = cell.textContent.trim();
@@ -709,9 +710,10 @@ function updateRowVisibility() {
         for (const colIndex of visibleColumnIndices) {
             const cell = cells[colIndex];
             if (cell) {
-                const hasLink = cell.querySelector('a.rating-link');
-                const ratingStars = cell.querySelector('.rating-stars');
-                const noRating = cell.querySelector('.no-rating');
+                const shown = sel => [...cell.querySelectorAll(sel)].find(el => !el.closest('.rating-pill, .no-rating')?.style.display || el.closest('.rating-pill, .no-rating').style.display !== 'none') || null;
+                const hasLink = shown('a.rating-link');
+                const ratingStars = shown('.rating-stars');
+                const noRating = shown('.no-rating');
                 const isEmpty = noRating && noRating.textContent.trim() === '–';
 
                 if ((hasLink || ratingStars) || (noRating && !isEmpty)) {
@@ -1303,6 +1305,7 @@ function topUpSliderResults() {
     } finally {
         window.facetReapplyDepth--;
         if (!window.facetReapplyDepth) {
+            window.reconcileFacetVisibility?.();
             window.updateCriticColumnVisibility?.();
             window.reconcileFacetVisibility?.();
         }
