@@ -1072,6 +1072,8 @@ function reapplyAllFacets() {
         window.facetReapplyDepth--;
     }
     if (!window.facetReapplyDepth) {
+        // Rows settle first, so the column pass sees the final visible rows.
+        reconcileFacetVisibility();
         window.updateCriticColumnVisibility?.();
         reconcileFacetVisibility();
     }
