@@ -14,7 +14,27 @@ import re
 import requests
 
 
+# Source pages that are permanently incomplete at the publisher (no review
+# data to import). Skipping them keeps one dead item from degrading the health
+# gate every batch. Add a URL only after confirming the page itself is at fault.
+KNOWN_UNRATABLE_URLS = frozenset({
+    'https://www.episodi.fi/elokuvat/primetime/',
+})
+
+
 class DiscoveryImporter:
+    @staticmethod
+    def _same_site_redirect(url, response):
+        from urllib.parse import urljoin, urlparse
+        location = (getattr(response, 'headers', None) or {}).get('Location')
+        if not location:
+            return None
+        target = urljoin(url, location)
+        parts = urlparse(target)
+        if parts.scheme != 'https' or parts.hostname != urlparse(url).hostname:
+            return None
+        return target
+
     """
     Yhdistää discovery-moduulin ja tietokannan.
     
@@ -278,7 +298,16 @@ class DiscoveryImporter:
                 response = requests.get(url, headers=headers, timeout=10, **({'allow_redirects':False} if queue else {}))
                 response.raise_for_status()
                 if queue and 300 <= response.status_code < 400:
-                    raise ValueError('IS article redirect needs review')
+                    # IS moves articles between sections (e.g. /tv-ja-elokuvat/
+                    # to /kulttuuri/). Follow a single same-site https hop so
+                    # such pages are classified instead of failing forever.
+                    target = self._same_site_redirect(url, response)
+                    if not target:
+                        raise ValueError('IS article redirect needs review')
+                    response = requests.get(target, headers=headers, timeout=10, allow_redirects=False)
+                    response.raise_for_status()
+                    if 300 <= response.status_code < 400:
+                        raise ValueError('IS article redirect needs review')
                 html = response.text
 
                 if source == 'is':
@@ -323,6 +352,10 @@ class DiscoveryImporter:
                                 author.strip().casefold() not in placeholders and
                                 not re.match(r'https?://',author.strip(),re.IGNORECASE))
                 valid_rating = type(review.rating_stars) is int and 1 <= review.rating_stars <= 5
+                if not (valid_title and valid_author and valid_rating) and url in KNOWN_UNRATABLE_URLS:
+                    print('   ⏭️  Known unratable source page; skipped')
+                    skipped += 1
+                    continue
                 if not (valid_title and valid_author and valid_rating):
                     print('   ❌ Incomplete review identity, author or rating; needs source review')
                     failed += 1
