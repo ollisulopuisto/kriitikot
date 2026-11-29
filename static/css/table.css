@@ -949,3 +949,8 @@ tbody tr:nth-child(even) td.window-odd-column { background-color: #fcfcfc; }
     .review-item.center-star-active .rating-star-shadow { opacity:.28; }
     .review-item .rating-star-shadow { transition: opacity 420ms ease; }
 }
+
+/* Keep the header row at its usual height when filters or search hide every critic column. */
+@media (min-width: 769px) {
+    thead tr.critic-row > th.movie-col { height: 7.9rem; }
+}
