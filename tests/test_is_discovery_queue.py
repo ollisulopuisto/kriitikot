@@ -187,3 +187,39 @@ def test_rejected_placeholder_author_counts_as_failed_outcome(monkeypatch,tmp_pa
     assert obj.is_stats['failed'] == 1
     assert obj.source_failures['is'] == 1
     assert db.query(Review).count() == 0
+
+
+def test_is_same_site_redirect_is_followed_once_and_classified(monkeypatch,tmp_path):
+    import discovery_importer
+    db=session();db.add(Publication(name='Ilta-Sanomat',short_name='is'));db.commit()
+    importer=DiscoveryImporter.__new__(DiscoveryImporter);importer.session=db;importer.source_failures={}
+    importer.is_cache_path=tmp_path/'queue.json';importer.scrapers={'is':ISScraper()}
+    start='https://www.is.fi/tv-ja-elokuvat/art-2000000000001.html'
+    moved='https://www.is.fi/kulttuuri/art-2000000000001.html'
+    importer.meta_scraper=SimpleNamespace(discover_new_reviews=lambda *a:[{'title':'Headline','url':start}])
+    calls=[]
+    def get(target,**kwargs):
+        calls.append(target);assert kwargs['allow_redirects'] is False
+        if target==start:
+            return SimpleNamespace(status_code=301,headers={'Location':moved},raise_for_status=lambda:None)
+        return SimpleNamespace(text=page({'tags':[{'key':'news'}]}),status_code=200,raise_for_status=lambda:None)
+    monkeypatch.setattr(discovery_importer.requests,'get',get)
+    assert importer.import_discovered_reviews('is',limit=1)==0
+    assert calls==[start,moved] and importer.source_failures['is']==0
+
+
+def test_is_cross_site_redirect_still_fails(monkeypatch,tmp_path):
+    import discovery_importer
+    db=session();db.add(Publication(name='Ilta-Sanomat',short_name='is'));db.commit()
+    importer=DiscoveryImporter.__new__(DiscoveryImporter);importer.session=db;importer.source_failures={}
+    importer.is_cache_path=tmp_path/'queue.json';importer.scrapers={'is':ISScraper()}
+    start='https://www.is.fi/tv-ja-elokuvat/art-2000000000002.html'
+    importer.meta_scraper=SimpleNamespace(discover_new_reviews=lambda *a:[{'title':'Headline','url':start}])
+    monkeypatch.setattr(discovery_importer.requests,'get',lambda t,**k:SimpleNamespace(status_code=302,headers={'Location':'https://example.com/x'},raise_for_status=lambda:None))
+    importer.import_discovered_reviews('is',limit=1)
+    assert importer.source_failures['is']==1
+
+
+def test_known_unratable_list_is_narrow():
+    from discovery_importer import KNOWN_UNRATABLE_URLS
+    assert KNOWN_UNRATABLE_URLS == {'https://www.episodi.fi/elokuvat/primetime/'}
