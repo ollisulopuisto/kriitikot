@@ -360,10 +360,10 @@
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012409902.html": {
       "title": "Ylen suorassa lähetyksessä rajua tekstiä – ”Oli aina halunnut työntyä...”",
-      "status": "failed",
+      "status": "excluded",
       "sequence": 51,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-11-28T19:24:01.078634"
+      "checked_at": "2026-11-29T17:42:19.430355"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012407184.html": {
       "title": "Sari uskoi löytäneensä rakkauden yhdysvaltalaisesta ”Michaelista” – sitten mies katosi ja Sari menetti 60 000 euroa",
@@ -832,35 +832,35 @@
       "status": "excluded",
       "sequence": 118,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-11-22T04:18:27.719614"
+      "checked_at": "2026-11-29T17:42:19.430355"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012373068.html": {
       "title": "Nämä asiat ovat Jehovan todistajilta kiellettyjä – opiskelijatytön tunnustuksella oli kauheat seuraukset",
       "status": "excluded",
       "sequence": 119,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-11-22T04:18:27.719614"
+      "checked_at": "2026-11-29T17:42:19.430355"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012356520.html": {
       "title": "Jaakko kärsi pitkään kivuista, eikä halunnut kertoa sairaudestaan kenellekään – sitten tuli puhelu, joka muutti kaiken",
       "status": "excluded",
       "sequence": 120,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-11-22T04:18:27.719614"
+      "checked_at": "2026-11-29T17:42:19.430355"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012369588.html": {
       "title": "Matthew Perryn sisko muistelee koskettavaa hetkeä näyttelijän hautajaisista – Frendit-kollegoilta liikuttava ele",
       "status": "excluded",
       "sequence": 121,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-11-22T04:18:27.719614"
+      "checked_at": "2026-11-29T17:42:19.430355"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012379673.html": {
       "title": "”Aira Samulin” ilmestyi Huomenta Suomeen – katsojat älähtivät: ”Mautonta”",
       "status": "excluded",
       "sequence": 122,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-11-22T04:18:27.719614"
+      "checked_at": "2026-11-29T17:42:19.430355"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012356451.html": {
       "title": "Tämä Hollywood-tähti näyttelee Joona Linnaa uudessa tv-sarjassa",
@@ -1750,6 +1750,48 @@
       "sequence": 4,
       "discovered_at": "2026-11-28T19:24:01.078634",
       "checked_at": "2026-11-28T19:24:01.078634"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012433825.html": {
+      "title": "Tätä Tommi Taurula juo oikeasti, kun hän korkkaa oluen Kari Taalasmaana Salkkareissa",
+      "status": "excluded",
+      "sequence": 0,
+      "discovered_at": "2026-11-29T17:42:19.430355",
+      "checked_at": "2026-11-29T17:42:19.430355"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012432814.html": {
+      "title": "Rimakauhua ja ____ – Millä sanalla tv-sarjan nimi jatkuu? Testaa tietosi",
+      "status": "excluded",
+      "sequence": 1,
+      "discovered_at": "2026-11-29T17:42:19.430355",
+      "checked_at": "2026-11-29T17:42:19.430355"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012445013.html": {
+      "title": "MTV:n juontajan vointi suorassa lähetyksessä herätti huolen – näin hän kommentoi: ”Ei mitään muita oireita”",
+      "status": "excluded",
+      "sequence": 2,
+      "discovered_at": "2026-11-29T17:42:19.430355",
+      "checked_at": "2026-11-29T17:42:19.430355"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012419093.html": {
+      "title": "Netflixin jouluinen hittielokuva houkuttelee katsomaan – lopputulos voi yllättää",
+      "status": "excluded",
+      "sequence": 3,
+      "discovered_at": "2026-11-29T17:42:19.430355",
+      "checked_at": "2026-11-29T17:42:19.430355"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012410796.html": {
+      "title": "Janne Katajan supersuosittu sarja palaa ruutuihin – taustalla muhii kuitenkin ikävä yllätys",
+      "status": "excluded",
+      "sequence": 4,
+      "discovered_at": "2026-11-29T17:42:19.430355",
+      "checked_at": "2026-11-29T17:42:19.430355"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012440788.html": {
+      "title": "Vanki Rasmus on viettänyt kaikki joulunsa laitoksessa 18-vuotiaasta lähtien – ”Helpompaa kuin ei ole perhettä”",
+      "status": "excluded",
+      "sequence": 5,
+      "discovered_at": "2026-11-29T17:42:19.430355",
+      "checked_at": "2026-11-29T17:42:19.430355"
     }
   }
 }
