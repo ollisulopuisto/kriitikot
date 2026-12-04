@@ -1651,28 +1651,28 @@
       "status": "excluded",
       "sequence": 0,
       "discovered_at": "2026-11-26T20:46:01.431530",
-      "checked_at": "2026-11-26T20:46:01.431530"
+      "checked_at": "2026-12-04T12:15:24.081765"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012439490.html": {
       "title": "Alone Suomi -tähti Eetu Kemppasen vastasyntynyt vauva sai aivoinfarktin",
       "status": "excluded",
       "sequence": 1,
       "discovered_at": "2026-11-26T20:46:01.431530",
-      "checked_at": "2026-11-26T20:46:01.431530"
+      "checked_at": "2026-12-04T12:15:24.081765"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012438087.html": {
       "title": "Ville Haapasalo passitetaan ruokakilpailusta kotiin – ”Tämä tuote oli moka”",
       "status": "excluded",
       "sequence": 2,
       "discovered_at": "2026-11-26T20:46:01.431530",
-      "checked_at": "2026-11-26T20:46:01.431530"
+      "checked_at": "2026-12-04T12:15:24.081765"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012438011.html": {
       "title": "Hollywood-tähden rietas elämä julki: ”Pannut kaikkia tyttäriämme”",
       "status": "excluded",
       "sequence": 0,
       "discovered_at": "2026-11-27T05:59:39.251861",
-      "checked_at": "2026-11-27T05:59:39.251861"
+      "checked_at": "2026-12-04T12:15:24.081765"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012443266.html": {
       "title": "MTV: Suuri muutos iltauutisiin",
@@ -1981,6 +1981,41 @@
       "sequence": 11,
       "discovered_at": "2026-12-03T14:14:03.636609",
       "checked_at": "2026-12-03T14:14:03.636609"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012457258.html": {
+      "title": "TIS-Ville ja Jonna-rakas: kihlat!",
+      "status": "excluded",
+      "sequence": 1,
+      "discovered_at": "2026-12-04T12:15:24.081765",
+      "checked_at": "2026-12-04T12:15:24.081765"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012456390.html": {
+      "title": "Vihattua tosi-tv-tähteä uhkaa jopa 60 vuoden vankeustuomio",
+      "status": "excluded",
+      "sequence": 2,
+      "discovered_at": "2026-12-04T12:15:24.081765",
+      "checked_at": "2026-12-04T12:15:24.081765"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012453903.html": {
+      "title": "Ylen suosikkiohjelma päättyy – katsojia Amerikasta asti",
+      "status": "excluded",
+      "sequence": 3,
+      "discovered_at": "2026-12-04T12:15:24.081765",
+      "checked_at": "2026-12-04T12:15:24.081765"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012455053.html": {
+      "title": "Zendayan poikkeuksellinen asu käänsi katseita – ”Aivan mieletön”",
+      "status": "excluded",
+      "sequence": 4,
+      "discovered_at": "2026-12-04T12:15:24.081765",
+      "checked_at": "2026-12-04T12:15:24.081765"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012454884.html": {
+      "title": "Historiallinen käänne Suomen Temppareissa – Aino ja Ville päätyvät poikkeukselliseen ratkaisuun",
+      "status": "excluded",
+      "sequence": 5,
+      "discovered_at": "2026-12-04T12:15:24.081765",
+      "checked_at": "2026-12-04T12:15:24.081765"
     }
   }
 }
