@@ -1399,7 +1399,7 @@
       "status": "excluded",
       "sequence": 199,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012425694.html": {
       "title": "Linna-sarjan Jyri katosi yllättäen kesken kuvausten – tästä on kyse",
@@ -1462,14 +1462,14 @@
       "status": "excluded",
       "sequence": 2,
       "discovered_at": "2026-11-22T18:53:26.222380",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012409333.html": {
       "title": "Marie Fredrikssonin viimeisistä vuosista uutta tietoa – aviomies kohtasi hirveän näyn: ”Lattia oli täynnä verta”",
       "status": "excluded",
       "sequence": 3,
       "discovered_at": "2026-11-22T18:53:26.222380",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012425695.html": {
       "title": "Waltteri hyppi trampoliinilla ja halvaantui – ”Tajusin, että nyt käy pahasti”",
@@ -1504,28 +1504,28 @@
       "status": "excluded",
       "sequence": 2,
       "discovered_at": "2026-11-23T23:08:31.205414",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012430399.html": {
       "title": "Kia Lehmuskosken uutinen kesken TTK-äänestyksen sai osan katsojista mietteliäiksi – ”Oliko tarkoituksellinen veto?”",
       "status": "excluded",
       "sequence": 3,
       "discovered_at": "2026-11-23T23:08:31.205414",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012430648.html": {
       "title": "Remppa vai muutto -ohjelman jättänyt Marko Paananen aloittaa uudessa ohjelmassa",
       "status": "excluded",
       "sequence": 4,
       "discovered_at": "2026-11-23T23:08:31.205414",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012415978.html": {
       "title": "Ravintolan omistaja osti veneen, vaikka häneltä pyydettiin sähkövatkainta – Kape Aihinen ei ole uskoa korviaan",
       "status": "excluded",
       "sequence": 5,
       "discovered_at": "2026-11-23T23:08:31.205414",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012400428.html": {
       "title": "Michael Jacksonista tehty uutuus­elokuva on käsittämätöntä katsottavaa – loppu­tekstien aikana mielessä pyörii lähinnä yksi asia",
@@ -1812,21 +1812,21 @@
       "status": "excluded",
       "sequence": 1,
       "discovered_at": "2026-12-01T00:44:25.414659",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012445782.html": {
       "title": "Maj-Brit Heljo on kuollut 100-vuotiaana",
       "status": "excluded",
       "sequence": 2,
       "discovered_at": "2026-12-01T00:44:25.414659",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012445860.html": {
       "title": "Amazing Race -kilpailija läpsäisee tytärtään – katsojat kuohuvat: \"Ei ole mikään vitsi\"",
       "status": "excluded",
       "sequence": 3,
       "discovered_at": "2026-12-01T00:44:25.414659",
-      "checked_at": "2026-12-01T00:44:25.414659"
+      "checked_at": "2026-12-09T08:47:17.028823"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012451166.html": {
       "title": "Ismo Leikolan muuttunut ulkonäkö häkellyttää – ”Kuin Steven Seagal”",
@@ -2177,6 +2177,27 @@
       "sequence": 7,
       "discovered_at": "2026-12-08T22:52:30.401686",
       "checked_at": "2026-12-08T22:52:30.401686"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012467000.html": {
+      "title": "Kultainen Venla -finalistit julkaistiin – tämä sarja kiilasi ylivoimaisesti kärkeen",
+      "status": "excluded",
+      "sequence": 0,
+      "discovered_at": "2026-12-09T08:47:17.028823",
+      "checked_at": "2026-12-09T08:47:17.028823"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012466991.html": {
+      "title": "Syöpään kuolleen Lauri Tanskasen muistoksi esitetään elokuva",
+      "status": "excluded",
+      "sequence": 1,
+      "discovered_at": "2026-12-09T08:47:17.028823",
+      "checked_at": "2026-12-09T08:47:17.028823"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012430469.html": {
+      "title": "Vuosia odotetun Babylon Berlinin viimeinen kausi on vihdoin täällä – Hitleristä nousi välittömästi kohu",
+      "status": "excluded",
+      "sequence": 2,
+      "discovered_at": "2026-12-09T08:47:17.028823",
+      "checked_at": "2026-12-09T08:47:17.028823"
     }
   }
 }
