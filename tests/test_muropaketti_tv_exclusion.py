@@ -39,7 +39,10 @@ def test_importer_excludes_series_without_creating_film_or_hiding_parser_failure
     importer = DiscoveryImporter.__new__(DiscoveryImporter)
     importer.session = db
     importer.source_failures = {}
-    importer.scrapers = {'muropaketti': MuropakettiScraper()}
+    scraper = MuropakettiScraper()
+    parse_tree = MagicMock(wraps=scraper.get_soup)
+    monkeypatch.setattr(scraper, 'get_soup', parse_tree)
+    importer.scrapers = {'muropaketti': scraper}
     importer.meta_scraper = SimpleNamespace(discover_new_reviews=lambda *a: [
         {'title': 'Candidate', 'url': 'https://muropaketti.com/elokuvat/elokuva-arvostelut/candidate/'}])
     importer.get_or_create_movie = MagicMock(side_effect=AssertionError('No movie writes'))
@@ -47,7 +50,9 @@ def test_importer_excludes_series_without_creating_film_or_hiding_parser_failure
     for html, failures in [(FIXTURE.read_text(), 0), (tag_page(['sarjat']), 0), ('Broken page', 1)]:
         monkeypatch.setattr(discovery_importer.requests, 'get', lambda *a, **k:
             SimpleNamespace(text=html, raise_for_status=lambda: None))
+        parse_tree.reset_mock()
         assert importer.import_discovered_reviews('muropaketti') == 0
+        parse_tree.assert_called_once_with(html)
         assert importer.source_failures == {'muropaketti': failures}
     assert db.query(Movie).count() == db.query(Critic).count() == db.query(Review).count() == 0
 
@@ -85,3 +90,23 @@ def test_explicit_article_series_tag_without_lead_is_excluded():
 ])
 def test_tags_outside_article_partial_tags_and_film_facts_do_not_exclude(html):
     assert MuropakettiScraper().exclusion_reason(html) is None
+
+
+def test_discovered_movie_reuses_parse_and_matches_standalone_review(monkeypatch):
+    url = 'https://muropaketti.com/elokuvat/elokuva-arvostelut/a-film/'
+    html = ('<meta name="author" content="Test Critic">' + tag_page(
+        ['sarjat'], '<div class="entry-content">'
+        '<p><strong>A film</strong> Ensi-ilta: today</p><img alt="1/5">'
+        '<p>Film review body text with enough characters to keep.</p></div>'))
+    scraper = MuropakettiScraper()
+    expected = scraper.parse_html(html, url)
+    parse_tree = MagicMock(wraps=scraper.get_soup)
+    monkeypatch.setattr(scraper, 'get_soup', parse_tree)
+
+    reason, review = scraper.parse_discovered_candidate(html, url)
+
+    assert reason is None
+    assert review.to_dict() == expected.to_dict()
+    assert review.rating_stars == 1
+    assert review.review_text == 'Film review body text with enough characters to keep.'
+    parse_tree.assert_called_once_with(html)

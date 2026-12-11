@@ -320,15 +320,19 @@ class DiscoveryImporter:
                             queue.finish(url, 'excluded')
                         continue
 
-                if source in {'demokraatti', 'ksml', 'muropaketti'}:
-                    reason = scraper.exclusion_reason(html)
-                    if reason:
-                        print(f'   ⏭️  {source.upper()} exclusion: {reason}')
-                        exclusions[reason] = exclusions.get(reason, 0) + 1
-                        skipped += 1
-                        continue
+                if source == 'muropaketti':
+                    reason, review = scraper.parse_discovered_candidate(html, url)
+                else:
+                    reason = scraper.exclusion_reason(html) if source in {'demokraatti', 'ksml'} else None
 
-                review = scraper.parse_html(html, url)
+                if reason:
+                    print(f'   ⏭️  {source.upper()} exclusion: {reason}')
+                    exclusions[reason] = exclusions.get(reason, 0) + 1
+                    skipped += 1
+                    continue
+
+                if source != 'muropaketti':
+                    review = scraper.parse_html(html, url)
                 if not review:
                     print("   ❌ Scraping epäonnistui")
                     failed += 1
