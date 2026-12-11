@@ -21,7 +21,9 @@ class MuropakettiScraper(BaseScraper):
         Category paths are not evidence: this site files TV beside movies.
         Incidental prose mentions and unidentified/broken pages still fail.
         """
-        soup = self.get_soup(html_content)
+        return self._exclusion_reason_from_soup(self.get_soup(html_content))
+
+    def _exclusion_reason_from_soup(self, soup) -> str | None:
         article = soup.select_one('article.content__wrapper')
         if not article or self._extract_title(article):
             return None  # A film-facts block conflicts with excluding a movie.
@@ -57,8 +59,17 @@ class MuropakettiScraper(BaseScraper):
             # esim. /pelit/peliarvostelut/..., eivätkä ne ole elokuvia.
             return None
         
+        return self._review_from_soup(self.get_soup(html_content), source_url)
+
+    def parse_discovered_candidate(self, html_content: str, source_url: str) -> tuple[str | None, Review | None]:
+        """Classify and parse a discovery candidate using a single HTML tree."""
         soup = self.get_soup(html_content)
-        
+        reason = self._exclusion_reason_from_soup(soup)
+        if reason or (source_url and not self._is_movie_review_url(source_url)):
+            return reason, None
+        return None, self._review_from_soup(soup, source_url)
+
+    def _review_from_soup(self, soup, source_url: str | None) -> Review | None:
         movie_title = self._extract_title(soup)
         critic_name = self._extract_critic(soup)
         rating_stars = self._extract_rating(soup)

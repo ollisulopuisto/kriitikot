@@ -468,3 +468,12 @@ regression failed first on main, passes320/390/768including collapse/reopen,
 tail/no-result/clear/reset/focus, desktop switch and overflow. Desktop900/1600
 suite passes,73Vitest and440pytest pass(1skip). Before/after pixels inspected.
 No scraping/DB changes/generated-data churn/deploy. Merge approval pending.
+
+## Muropaketti discovery parsing, 2026-12-11
+
+Discovery candidates now share one BeautifulSoup tree between the TV-series
+check and review extraction. The exclusion check still looks inside the
+article wrapper, while review extraction still sees the whole document. The
+standalone scraper API and discovery outcomes did not change. Offline parsing
+on 4.9k/28.7k-character film fixtures took 1.72/8.79 ms before and 0.92/4.47 ms
+after (medians); this excludes network and database time.
