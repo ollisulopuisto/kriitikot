@@ -148,9 +148,11 @@ class MuropakettiScraper(BaseScraper):
         images = soup.find_all('img')
         
         for img in images:
-            # 1. Tarkista alt-teksti
-            alt_text = img.get('alt', '')
-            match = re.search(r'arvosana[:\s]+(\d+)/5', alt_text, re.IGNORECASE)
+            # 1. Tarkista alt-teksti: joko "Arvosana: X/5" tai paljas "X/5".
+            # Alt-teksti kertoo toimituksen arvosanan ja voittaa tiedostonimen.
+            alt_text = img.get('alt', '').strip()
+            match = (re.search(r'arvosana[:\s]+(\d+)/5', alt_text, re.IGNORECASE) or
+                     re.fullmatch(r'(\d)/5', alt_text))
             if match:
                 rating = int(match.group(1))
                 if 1 <= rating <= 5:
@@ -165,7 +167,12 @@ class MuropakettiScraper(BaseScraper):
                     if match:
                         rating_str = match.group(1)
                         # Muunna: 05 -> 0.5, 2 -> 2, 25 -> 2.5, 3 -> 3, jne.
-                        if len(rating_str) == 1:
+                        # Poikkeus: tahdet-0.png on sivuston yhden tähden
+                        # kuvatiedosto (tahdet-1.png ei ole olemassa ja
+                        # tahdet-0.png nayttaa yhden taydetyn tähden).
+                        if rating_str == '0':
+                            rating = 1
+                        elif len(rating_str) == 1:
                             # Kokonaisluku: 2, 3, 4, 5
                             rating = int(rating_str)
                         elif len(rating_str) == 2:
