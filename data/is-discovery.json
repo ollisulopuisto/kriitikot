@@ -1651,28 +1651,28 @@
       "status": "excluded",
       "sequence": 0,
       "discovered_at": "2026-11-26T20:46:01.431530",
-      "checked_at": "2026-12-04T12:15:24.081765"
+      "checked_at": "2026-12-12T04:53:34.406177"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012439490.html": {
       "title": "Alone Suomi -tähti Eetu Kemppasen vastasyntynyt vauva sai aivoinfarktin",
       "status": "excluded",
       "sequence": 1,
       "discovered_at": "2026-11-26T20:46:01.431530",
-      "checked_at": "2026-12-04T12:15:24.081765"
+      "checked_at": "2026-12-12T04:53:34.406177"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012438087.html": {
       "title": "Ville Haapasalo passitetaan ruokakilpailusta kotiin – ”Tämä tuote oli moka”",
       "status": "excluded",
       "sequence": 2,
       "discovered_at": "2026-11-26T20:46:01.431530",
-      "checked_at": "2026-12-04T12:15:24.081765"
+      "checked_at": "2026-12-12T04:53:34.406177"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012438011.html": {
       "title": "Hollywood-tähden rietas elämä julki: ”Pannut kaikkia tyttäriämme”",
       "status": "excluded",
       "sequence": 0,
       "discovered_at": "2026-11-27T05:59:39.251861",
-      "checked_at": "2026-12-04T12:15:24.081765"
+      "checked_at": "2026-12-12T04:53:34.406177"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012443266.html": {
       "title": "MTV: Suuri muutos iltauutisiin",
@@ -1987,35 +1987,35 @@
       "status": "excluded",
       "sequence": 1,
       "discovered_at": "2026-12-04T12:15:24.081765",
-      "checked_at": "2026-12-04T12:15:24.081765"
+      "checked_at": "2026-12-12T04:53:34.406177"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012456390.html": {
       "title": "Vihattua tosi-tv-tähteä uhkaa jopa 60 vuoden vankeustuomio",
       "status": "excluded",
       "sequence": 2,
       "discovered_at": "2026-12-04T12:15:24.081765",
-      "checked_at": "2026-12-04T12:15:24.081765"
+      "checked_at": "2026-12-12T04:53:34.406177"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012453903.html": {
       "title": "Ylen suosikkiohjelma päättyy – katsojia Amerikasta asti",
       "status": "excluded",
       "sequence": 3,
       "discovered_at": "2026-12-04T12:15:24.081765",
-      "checked_at": "2026-12-04T12:15:24.081765"
+      "checked_at": "2026-12-12T04:53:34.406177"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012455053.html": {
       "title": "Zendayan poikkeuksellinen asu käänsi katseita – ”Aivan mieletön”",
       "status": "excluded",
       "sequence": 4,
       "discovered_at": "2026-12-04T12:15:24.081765",
-      "checked_at": "2026-12-04T12:15:24.081765"
+      "checked_at": "2026-12-12T04:53:34.406177"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012454884.html": {
       "title": "Historiallinen käänne Suomen Temppareissa – Aino ja Ville päätyvät poikkeukselliseen ratkaisuun",
       "status": "excluded",
       "sequence": 5,
       "discovered_at": "2026-12-04T12:15:24.081765",
-      "checked_at": "2026-12-04T12:15:24.081765"
+      "checked_at": "2026-12-12T04:53:34.406177"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012449888.html": {
       "title": "Muistatko muodonmuutoksellaan ällistyttäneen lentoemäntä Martinan? Tältä hän näyttää nyt",
@@ -2228,7 +2228,7 @@
       "checked_at": "2026-12-11T05:03:06.865663"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012468201.html": {
-      "title": "6-vuotias pikkutyttö katosi jouluna kotoaan – isä teki kellarista hirvittävän löydön",
+      "title": "Lapsimissi JonBenét Ramsey löytyi surmattuna kellarista – nyt perhe rikkoi hiljaisuuden",
       "status": "excluded",
       "sequence": 1,
       "discovered_at": "2026-12-11T05:03:06.865663",
@@ -2268,6 +2268,34 @@
       "sequence": 6,
       "discovered_at": "2026-12-11T05:03:06.865663",
       "checked_at": "2026-12-11T05:03:06.865663"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012454383.html": {
+      "title": "Ville ”Viki” Eerikkilän vaimo soitti kesken suoran lähetyksen kotoa – syynä keskenmeno",
+      "status": "excluded",
+      "sequence": 0,
+      "discovered_at": "2026-12-12T04:53:34.406177",
+      "checked_at": "2026-12-12T04:53:34.406177"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012462715.html": {
+      "title": "Nicole Kidmanin ja Sandra Bullockin ulkonäkö herättää hämmästystä – ”Näyttivät niin luonnottomilta”",
+      "status": "excluded",
+      "sequence": 1,
+      "discovered_at": "2026-12-12T04:53:34.406177",
+      "checked_at": "2026-12-12T04:53:34.406177"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012474548.html": {
+      "title": "Oikaisu: Kolmiodraama-Ollin syytejutussa oli väärän miehen kuva",
+      "status": "excluded",
+      "sequence": 2,
+      "discovered_at": "2026-12-12T04:53:34.406177",
+      "checked_at": "2026-12-12T04:53:34.406177"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012471605.html": {
+      "title": "Anna-Liisa Tiluksen Facebookissa alkoi vilske Ylen suosikkisarjasta – ”Parasta ikinä”",
+      "status": "excluded",
+      "sequence": 3,
+      "discovered_at": "2026-12-12T04:53:34.406177",
+      "checked_at": "2026-12-12T04:53:34.406177"
     }
   }
 }
