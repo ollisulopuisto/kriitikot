@@ -2667,6 +2667,27 @@
       "sequence": 2,
       "discovered_at": "2026-12-19T16:19:21.149958",
       "checked_at": "2026-12-19T16:19:21.149958"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012482611.html": {
+      "title": "Hän voitti Masked Singer Suomen – Krista Siegfrids vajosi lattiaan",
+      "status": "excluded",
+      "sequence": 0,
+      "discovered_at": "2026-12-20T02:59:52.964032",
+      "checked_at": "2026-12-20T02:59:52.964032"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012486421.html": {
+      "title": "Heikki Paasonen hylkäsi Amazing Race -parin suorituksen – itkuinen pari: ”Olen meistä tosi ylpeä”",
+      "status": "excluded",
+      "sequence": 1,
+      "discovered_at": "2026-12-20T02:59:52.964032",
+      "checked_at": "2026-12-20T02:59:52.964032"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012483135.html": {
+      "title": "Katsojat olivat varmoja tästä Masked Singer -hahmosta – näin kävi finaalissa",
+      "status": "excluded",
+      "sequence": 2,
+      "discovered_at": "2026-12-20T02:59:52.964032",
+      "checked_at": "2026-12-20T02:59:52.964032"
     }
   }
 }
