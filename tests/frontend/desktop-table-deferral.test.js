@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import { setupDOM } from './test-helper';
 
 /**
@@ -70,6 +70,28 @@ function setViewport(width) {
 describe('Desktop-taulukon laiska rakentaminen', () => {
   beforeEach(() => {
     setViewport(1024);
+    // jsdom's native media query tracks its mock screen, not writes to innerWidth.
+    // Drive the same breakpoint the browser app uses from this suite's simulated viewport.
+    const appQuery = '(min-width: 769px)';
+    const realMatchMedia = window.matchMedia?.bind(window);
+    vi.stubGlobal('matchMedia', (media) => {
+      if (media !== appQuery) return realMatchMedia?.(media);
+      return {
+        media,
+        get matches() { return window.innerWidth >= 769; },
+        addEventListener() {},
+        removeEventListener() {},
+      };
+    });
+  });
+
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('simulates both sides of the actual desktop media query', () => {
+    for (const width of [390, 1280]) {
+      setViewport(width);
+      expect(window.matchMedia('(min-width: 769px)').matches).toBe(width >= 769);
+    }
   });
 
   it('parsii <template>-elementin tbodyn sisällä ilman että rivit ovat DOMissa', () => {
