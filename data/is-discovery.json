@@ -321,35 +321,35 @@
       "status": "excluded",
       "sequence": 45,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-12-14T02:59:43.857121"
+      "checked_at": "2026-12-21T20:38:54.232522"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012387137.html": {
       "title": "Rimakauhua ja rakkautta -sarjan kotimainen versio seuraa uskollisesti brittihittiä – yksi asia silti tökkii",
       "status": "excluded",
       "sequence": 46,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-12-14T02:59:43.857121"
+      "checked_at": "2026-12-21T20:38:54.232522"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012382614.html": {
       "title": "Yksi Amazing Race Suomi -joukkue kiinnittää huomion heti – maisteli marjalikööriä kesken jakson",
       "status": "excluded",
       "sequence": 47,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-12-14T02:59:43.857121"
+      "checked_at": "2026-12-21T20:38:54.232522"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012397941.html": {
       "title": "Kari Hietalahden jalka puutui Tallinnassa käsittämättömällä tavalla – lääkärin tuomio pysäytti: ”Voi jumalauta”",
       "status": "excluded",
       "sequence": 48,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-12-14T02:59:43.857121"
+      "checked_at": "2026-12-21T20:38:54.232522"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012215034.html": {
       "title": "Nelli Matula kertoo erikoisesta ilmiöstä – miehet laittavat hänelle yksityisviestiä aina yhdestä asiasta",
       "status": "excluded",
       "sequence": 49,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-12-14T02:59:43.857121"
+      "checked_at": "2026-12-21T20:38:54.232522"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012385646.html": {
       "title": "Ruotsalaistähti Alexander Skarsgårdin häkellyttää eroottisessa elokuvassa",
@@ -370,14 +370,14 @@
       "status": "excluded",
       "sequence": 52,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-12-14T02:59:43.857121"
+      "checked_at": "2026-12-21T20:38:54.232522"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012394514.html": {
       "title": "Tänään tv:ssä Ylen lukumaraton – Mr. Lordia varten tehtiin erityisjärjestelyitä",
       "status": "excluded",
       "sequence": 53,
       "discovered_at": "2026-11-21T04:57:26.143901",
-      "checked_at": "2026-12-14T02:59:43.857121"
+      "checked_at": "2026-12-21T20:38:54.232522"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012409341.html": {
       "title": "Jari on varastanut kaupasta noin vuoden ajan – näin hän sen tekee",
@@ -2704,7 +2704,7 @@
       "checked_at": "2026-12-20T16:35:39.352175"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012464392.html": {
-      "title": "Harry Potter -sarjan näyttelijä sai tappo­uhkauksia, kaksi on jo ottanut loparit – uutuussarjan kulisseista tihkuu rajua tietoa",
+      "title": "Harry Potter -sarjan näyttelijä sai tappo­uhkauksia, kaksi on jo ottanut loparit – uutuus­sarjan kulisseista tihkuu rajua tietoa",
       "status": "excluded",
       "sequence": 2,
       "discovered_at": "2026-12-20T16:35:39.352175",
@@ -2725,7 +2725,7 @@
       "checked_at": "2026-12-20T16:35:39.352175"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012484133.html": {
-      "title": "Hämmentävä tragedia järkytti kaupunkilaisia – kaimat murhattiin vain kolmen päivän välein",
+      "title": "Toisilleen tuntemattomat kaimat murhattiin kolmen päivän välein – hurja teoria turhauttaa yhä uhrin tytärtä",
       "status": "excluded",
       "sequence": 0,
       "discovered_at": "2026-12-21T03:20:44.295010",
@@ -2737,6 +2737,62 @@
       "sequence": 1,
       "discovered_at": "2026-12-21T03:20:44.295010",
       "checked_at": "2026-12-21T03:20:44.295010"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012465082.html": {
+      "title": "Jennifer Beals hurmasi maailman 1980-luvulla – tältä hän näyttää nyt",
+      "status": "excluded",
+      "sequence": 0,
+      "discovered_at": "2026-12-21T20:38:54.232522",
+      "checked_at": "2026-12-21T20:38:54.232522"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012495308.html": {
+      "title": "Tv-tähden unelmien häämatka sai järkyttävän lopun – iskeytyi maahan ökyhuvilan kolmannesta kerroksesta",
+      "status": "excluded",
+      "sequence": 1,
+      "discovered_at": "2026-12-21T20:38:54.232522",
+      "checked_at": "2026-12-21T20:38:54.232522"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012495202.html": {
+      "title": "Mikko Leppilampi: yllätyspaluu! – näin hän kommentoi",
+      "status": "excluded",
+      "sequence": 2,
+      "discovered_at": "2026-12-21T20:38:54.232522",
+      "checked_at": "2026-12-21T20:38:54.232522"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012495531.html": {
+      "title": "Pekka Pouta sekoili sanoissaan MTV:n suorassa lähetyksessä",
+      "status": "excluded",
+      "sequence": 3,
+      "discovered_at": "2026-12-21T20:38:54.232522",
+      "checked_at": "2026-12-21T20:38:54.232522"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012495052.html": {
+      "title": "Satu Taiveaho kertoo nyt piinaavista hetkistään Amazing Race Suomessa",
+      "status": "excluded",
+      "sequence": 4,
+      "discovered_at": "2026-12-21T20:38:54.232522",
+      "checked_at": "2026-12-21T20:38:54.232522"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012493568.html": {
+      "title": "Katsojat äimänä – Ylen sarja herätti huomion erityisestä syystä: ”Yhdennäköisyys...”",
+      "status": "excluded",
+      "sequence": 5,
+      "discovered_at": "2026-12-21T20:38:54.232522",
+      "checked_at": "2026-12-21T20:38:54.232522"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012493087.html": {
+      "title": "Pelkokerroin-kilpailijat julki – yksi julkkis mukana",
+      "status": "excluded",
+      "sequence": 6,
+      "discovered_at": "2026-12-21T20:38:54.232522",
+      "checked_at": "2026-12-21T20:38:54.232522"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012461813.html": {
+      "title": "Arja Saijonmaa möläytti tv:ssä viattomalta kuulostaneen lauseen – joutui vaihtamaan koko uransa suunnan",
+      "status": "excluded",
+      "sequence": 7,
+      "discovered_at": "2026-12-21T20:38:54.232522",
+      "checked_at": "2026-12-21T20:38:54.232522"
     }
   }
 }
