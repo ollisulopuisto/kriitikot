@@ -72,6 +72,13 @@ describe('Desktop-taulukon laiska rakentaminen', () => {
     setViewport(1024);
   });
 
+  it('simulates both sides of the actual desktop media query', () => {
+    for (const width of [390, 1280]) {
+      setViewport(width);
+      expect(window.matchMedia('(min-width: 769px)').matches).toBe(width >= 769);
+    }
+  });
+
   it('parsii <template>-elementin tbodyn sisällä ilman että rivit ovat DOMissa', () => {
     // Mobiilileveys: templatea ei pureta
     setViewport(390);
