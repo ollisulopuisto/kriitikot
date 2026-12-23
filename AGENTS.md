@@ -477,3 +477,16 @@ article wrapper, while review extraction still sees the whole document. The
 standalone scraper API and discovery outcomes did not change. Offline parsing
 on 4.9k/28.7k-character film fixtures took 1.72/8.79 ms before and 0.92/4.47 ms
 after (medians); this excludes network and database time.
+
+## Avengers: Doomsday duplicate merge, 2026-12-23
+
+Merged duplicate movie 394 (`The Avengers: Doomsday`) into movie 393
+(`Avengers: Doomsday`): both shared `tmdb_id=1003596` and `imdb_id=tt21357150`,
+and title similarity was 0.8947 (just below the 0.9 threshold). Moved review
+1179 (Muropaketti, Tatu Junni, 2★) to movie 393 with no critic collision and
+deleted movie 394 (339 -> 338 movies, 1,139 reviews unchanged). Movie 393
+already carried all metadata including `letterboxd_url` and the clean
+`nytleffaan_url`. Guarded, dry-run-first, idempotent script:
+`scripts/repair_avengers_doomsday.py`. Regression:
+`tests/test_avengers_doomsday_repair.py`. Generated `docs/` untouched; the
+next ordinary publication will consume the updated DB.
