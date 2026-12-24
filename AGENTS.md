@@ -490,3 +490,20 @@ already carried all metadata including `letterboxd_url` and the clean
 `scripts/repair_avengers_doomsday.py`. Regression:
 `tests/test_avengers_doomsday_repair.py`. Generated `docs/` untouched; the
 next ordinary publication will consume the updated DB.
+
+## Duplicate-TMDB merges and metadata repairs, 2026-12-24
+
+Resolved the six remaining duplicate-`tmdb_id` movie pairs (outside
+`Avengers: Doomsday` in PR #149). Merged three same-film duplicates with no
+critic collisions: `299: Ice Tower` -> `292: The Ice Tower` (2025),
+`58: The Black Phone 2` -> `15: Black Phone 2` (2025), and
+`158: Goat` -> `155: Goat: Kaikkien aikojen paras` (2026, carrying over
+`letterboxd_url`). Corrected three mismatched films instead of merging:
+`257: Amélie` (2001, `tmdb_id=194`, `imdb_id=tt0211915`, `poster_url=NULL`),
+`318: La Grazia` (2025, `tmdb_id=1397364`, `poster_url=NULL`), and split
+`336: Nälkäpeli` (2012, `tmdb_id=70160`, `imdb_id=tt1392170`, `poster_url=NULL`)
+by moving review 1044 to a new `Nälkäpeli – Matkijanärhi, osa 1` row (2014,
+`tmdb_id=131631`, `imdb_id=tt1951265`). Net DB change after #149: 338 -> 336
+movies, 1,139 reviews unchanged. Guarded idempotent script:
+`scripts/repair_tmdb_duplicates.py`; regression:
+`tests/test_tmdb_duplicates_repair.py`. Generated `docs/` untouched.
