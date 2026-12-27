@@ -2673,21 +2673,21 @@
       "status": "excluded",
       "sequence": 0,
       "discovered_at": "2026-12-20T02:59:52.964032",
-      "checked_at": "2026-12-20T02:59:52.964032"
+      "checked_at": "2026-12-27T03:40:14.341538"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012486421.html": {
       "title": "Heikki Paasonen hylkäsi Amazing Race -parin suorituksen – itkuinen pari: ”Olen meistä tosi ylpeä”",
       "status": "excluded",
       "sequence": 1,
       "discovered_at": "2026-12-20T02:59:52.964032",
-      "checked_at": "2026-12-20T02:59:52.964032"
+      "checked_at": "2026-12-27T03:40:14.341538"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012483135.html": {
       "title": "Katsojat olivat varmoja tästä Masked Singer -hahmosta – näin kävi finaalissa",
       "status": "excluded",
       "sequence": 2,
       "discovered_at": "2026-12-20T02:59:52.964032",
-      "checked_at": "2026-12-20T02:59:52.964032"
+      "checked_at": "2026-12-27T03:40:14.341538"
     },
     "https://www.is.fi/tv-ja-elokuvat/art-2000012464465.html": {
       "title": "Televisio auki 21.30: uusi kotimainen rikossarja imaisee mukaansa",
@@ -3087,6 +3087,13 @@
       "sequence": 2,
       "discovered_at": "2026-12-26T17:11:43.600941",
       "checked_at": "2026-12-26T17:11:43.600941"
+    },
+    "https://www.is.fi/tv-ja-elokuvat/art-2000012473829.html": {
+      "title": "Saman miehen kanssa seurustelevat siskokset tekivät paljastuksen petipuuhistaan – somessa kuohahti",
+      "status": "excluded",
+      "sequence": 1,
+      "discovered_at": "2026-12-27T03:40:14.341538",
+      "checked_at": "2026-12-27T03:40:14.341538"
     }
   }
 }
